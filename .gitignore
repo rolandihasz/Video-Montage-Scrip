@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Video & montage media
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.ts
+vids/
+
+# Temporary ffmpeg concat/segment artifacts
+concat.txt
+seg_*.mp4
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
