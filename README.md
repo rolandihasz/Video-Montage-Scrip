@@ -31,6 +31,7 @@ pip install numpy
 
 ```bash
 python cat_montage_fast.py <input_dir> <output_file> [options]
+python cat_montage_fast.py ".\vids" ".\cat_highlights.mp4" --nvenc --captions --music ".\sneaky_snitch.mp3"
 ```
 
 ### Examples
